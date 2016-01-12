@@ -1,4 +1,5 @@
-Wait up to an hour or so until all Nansat dependencies are installed.
+Wait up to an hour or so until all Nansat dependencies are installed
+(the longest TASK is "Install Nansat requirements").
 
 ...
 
